@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller outputs
+build/
+dist/
+*.manifest
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# User configurations
+widget_config.json
+widget_config.json.bak
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
